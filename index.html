@@ -164,6 +164,17 @@ footer .social a{color:var(--s)}
  .slider .knob{width:56px;height:56px;margin:-28px 0 0 -28px}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.glass{transition:none}}
+
+/* Grands écrans : contenu centré dans un conteneur de 1440 px, accueil plafonné */
+@media (min-width:1441px){
+ :root{--gx:calc((100vw - 1440px)/2 + 56px)}
+ .pad{padding-left:var(--gx);padding-right:var(--gx)}
+ .hero .t,.pin{left:var(--gx)}
+ .hero .side{right:var(--gx)}
+ .contact{margin-left:calc(var(--gx) - 56px);margin-right:calc(var(--gx) - 56px)}
+ .zone{padding-left:calc(var(--gx) - 56px)}
+ .hero{max-height:940px}
+}
 </style>
 </head>
 <body>
